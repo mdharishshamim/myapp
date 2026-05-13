@@ -1,25 +1,31 @@
-import logo from './logo.svg';
-import './App.css';
-
-function App() {
+import { Routes , Route} from "react-router-dom";
+import Home from "./Pages/Home";
+import AboutUs from "./Pages/AboutUs";
+import Programs from "./Components/Programs";
+import Login from "./Pages/Login";
+import FarmerDashboard from "./Pages/FarmerDashboard";
+import ComplianceOfficer from "./Pages/ComplianceOfficer";
+import GovernmentAuditor from "./Pages/GovernmentAuditor";
+import RuralOfficerDashboard from "./Pages/RuralOfficerDashboard";
+import AdminDashboard from "./Pages/AdminDashboard";
+import ForgotPassword from "./Components/ForgotPassword";
+import Register from "./Components/Register";
+import ProgramManagerDashboard from "./Pages/ProgramManagerDashboard";
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+      <Routes >
+        <Route path="/" element={<Home />} />
+        <Route path="/programs" element={<Programs />} />
+        <Route path="/aboutus" element={<AboutUs />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/farmerdashboard" element={<FarmerDashboard />} />
+        <Route path="/complianceofficer" element={<ComplianceOfficer />} />
+        <Route path="/governmentauditor" element={<GovernmentAuditor />} />
+        <Route path="/programmanager" element={<ProgramManagerDashboard />} />
+        <Route path="/register" element={<Register />} />
+        <Route path="/admindashboard" element={<AdminDashboard />} />
+        <Route path="/forgot-password" element={<ForgotPassword />} />
+        <Route path="/ruralofficerdashboard" element={<RuralOfficerDashboard />} />
+      </Routes>
+  )
 }
-
-export default App;
